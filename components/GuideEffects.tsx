@@ -177,9 +177,9 @@ export function GuideEffects() {
                   visibleSections.delete(entry.target.id);
                 }
               });
-              const current = Array.from(linksById.keys()).find((id) =>
-                visibleSections.has(id),
-              );
+              const current = Array.from(linksById.keys())
+                .reverse()
+                .find((id) => visibleSections.has(id));
               railLinks.forEach((link) => {
                 link.setAttribute(
                   "aria-current",
