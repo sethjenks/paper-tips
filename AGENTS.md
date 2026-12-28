@@ -62,8 +62,8 @@ Check at 1400px, 900px, and 390px widths; also 360px (single-column nav) and 375
 - **Site navigation** — shared Guide / Notes navigation directly below the ruler; `aria-current="page"` marks the active surface. Stacks stays off the nav until it is ready.
 - **Masthead** — `Paper.tips` wordmark + lede; the eyebrow credits paper.design with its logo
 - **The Twelve** (`.quickcard`) — one-screen grid of the 12 core shortcuts; header has "copy as svg", and `@media print` renders *only* this card as a one-pager
-- **Contents** (`.pagenav`, mobile-only ≤1079px) / **Layers rail** (`.rail`, desktop) — same 11 sections, same icons; scrollspy sets `aria-current`
-- **11 artboard sections** — each a `.ab-frame` with corner registration ticks; `#type` has `.featured` (accent label, filled ground, extra air — deliberately *not* wider; a width bleed was tried and removed)
+- **Contents** (`.pagenav`, mobile-only ≤1079px) / **Layers rail** (`.rail`, desktop) — same 12 sections, same icons; scrollspy sets `aria-current`
+- **12 artboard sections** — each a `.ab-frame` with corner registration ticks; `#type` has `.featured` (accent label, filled ground, extra air — deliberately *not* wider; a width bleed was tried and removed)
 - **"high leverage" band** (`.startbar`) — sits directly above `#type` as its lead-in
 - **Footer** — attribution, trademark notice, byline centred in symmetric 64px gaps
 - **Field notes** — `.reading-shell` is deliberately single-column and must not inherit the guide's 186px layers-rail grid. The notes index is an image-led dated list; each post is a `.note-frame` with a hero image and registration ticks. Supporting markdown images sit beside the tutorial step they explain. Print renders a field-note article, while the guide still prints only The Twelve.
@@ -85,4 +85,4 @@ Check at 1400px, 900px, and 390px widths; also 360px (single-column nav) and 375
 
 - Design-iteration history (baseline → critique → polish) lives in the `life-os` vault repo, branch `paper-guide-polish`; pre-critique baseline on its `master`.
 - A shareable preview is published as a Claude artifact (same content, wrapper tags stripped).
-- The guide footer records the Nov 2, 2026 build-log pass covering September 2026. The masthead still says compiled September 2026, the changelog month. Shortcut count and those compiled lines should move together when updating.
+- The guide footer records the Dec 28, 2026 pass covering October through December 2026. The masthead says compiled December 2026. Shortcut count and those compiled lines should move together when updating.

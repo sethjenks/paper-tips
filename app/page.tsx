@@ -13,7 +13,7 @@ export default function Home() {
         <p className="eyebrow">
           <span>An unofficial field guide to</span>
           <svg className="mark" aria-hidden="true"><use href="#ic-paper"/></svg><span>paper.design</span><span className="dot" aria-hidden="true">/</span>
-          <span>compiled september 2026</span>
+          <span>compiled december 2026</span>
         </p>
         <h1>Paper <span>Tips</span></h1>
         <p className="lede"><strong>Get fast in Paper.</strong> Every shortcut worth knowing, plus how to put agents to work.</p>
@@ -44,7 +44,7 @@ export default function Home() {
       </section>
       
       <nav className="pagenav" aria-label="Sections">
-        <header><h2>CONTENTS</h2><span>11 sections</span></header>
+        <header><h2>CONTENTS</h2><span>12 sections</span></header>
         <ol>
           <li><a href="#canvas"><svg><use href="#ic-canvas"/></svg><span className="lbl">Canvas</span><span className="n" aria-hidden="true">01</span></a></li>
           <li><a href="#selection"><svg><use href="#ic-select"/></svg><span className="lbl">Selection</span><span className="n" aria-hidden="true">02</span></a></li>
@@ -53,15 +53,16 @@ export default function Home() {
           <li><a href="#vector"><svg><use href="#ic-pen"/></svg><span className="lbl">Vector &amp; pen</span><span className="n" aria-hidden="true">05</span></a></li>
           <li><a href="#ai"><svg><use href="#ic-ai"/></svg><span className="lbl">AI &amp; shaders</span><span className="n" aria-hidden="true">06</span></a></li>
           <li><a href="#color"><svg><use href="#ic-color"/></svg><span className="lbl">Color &amp; tokens</span><span className="n" aria-hidden="true">07</span></a></li>
-          <li><a href="#export"><svg><use href="#ic-export"/></svg><span className="lbl">Export</span><span className="n" aria-hidden="true">08</span></a></li>
-          <li><a href="#figma"><svg className="brandmark"><use href="#ic-figma"/></svg><span className="lbl">Figma &amp; paste</span><span className="n" aria-hidden="true">09</span></a></li>
-          <li><a href="#collab"><svg><use href="#ic-comment"/></svg><span className="lbl">Collaboration</span><span className="n" aria-hidden="true">10</span></a></li>
-          <li><a href="#mcp"><svg><use href="#ic-mcp"/></svg><span className="lbl">MCP &amp; agents</span><span className="n" aria-hidden="true">11</span></a></li>
+          <li><a href="#components"><svg><use href="#ic-component"/></svg><span className="lbl">Components</span><span className="n" aria-hidden="true">08</span></a></li>
+          <li><a href="#export"><svg><use href="#ic-export"/></svg><span className="lbl">Export</span><span className="n" aria-hidden="true">09</span></a></li>
+          <li><a href="#figma"><svg className="brandmark"><use href="#ic-figma"/></svg><span className="lbl">Figma &amp; paste</span><span className="n" aria-hidden="true">10</span></a></li>
+          <li><a href="#collab"><svg><use href="#ic-comment"/></svg><span className="lbl">Collaboration</span><span className="n" aria-hidden="true">11</span></a></li>
+          <li><a href="#mcp"><svg><use href="#ic-mcp"/></svg><span className="lbl">MCP &amp; agents</span><span className="n" aria-hidden="true">12</span></a></li>
         </ol>
       </nav>
       
       <aside className="rail" aria-label="Contents">
-        <h2>LAYERS <span className="n">&middot; 11</span></h2>
+        <h2>LAYERS <span className="n">&middot; 12</span></h2>
         <ol>
           <li><a href="#canvas"><svg><use href="#ic-canvas"/></svg>Canvas</a></li>
           <li><a href="#selection"><svg><use href="#ic-select"/></svg>Selection</a></li>
@@ -70,6 +71,7 @@ export default function Home() {
           <li><a href="#vector"><svg><use href="#ic-pen"/></svg>Vector &amp; pen</a></li>
           <li><a href="#ai"><svg><use href="#ic-ai"/></svg>AI &amp; shaders</a></li>
           <li><a href="#color"><svg><use href="#ic-color"/></svg>Color &amp; tokens</a></li>
+          <li><a href="#components"><svg><use href="#ic-component"/></svg>Components</a></li>
           <li><a href="#export"><svg><use href="#ic-export"/></svg>Export</a></li>
           <li><a href="#figma"><svg className="brandmark"><use href="#ic-figma"/></svg>Figma &amp; paste</a></li>
           <li><a href="#collab"><svg><use href="#ic-comment"/></svg>Collaboration</a></li>
@@ -122,6 +124,10 @@ export default function Home() {
             <li><b>Desktop tabs</b><span className="m">Paper Desktop supports tabs, so you can keep multiple files open like a browser.</span></li>
             <li><b>Agents work in background tabs</b><span className="m">An agent can work across those open files, including ones sitting in background tabs.</span></li>
             <li><b>Large files got faster</b><span className="m">Memory use is about half of what it was. New tabs and page switches load faster, and pan and zoom are much smoother in big files.</span></li>
+            <li><b>Set a file thumbnail</b><span className="m">Right-click an artboard and choose Set as thumbnail to use it as the file cover.</span></li>
+            <li><b>Page icons and dividers</b><span className="m">Right-click a page to change its icon or add a divider in the page list.</span></li>
+            <li><b>Safari can view files</b><span className="m">Paper files can be viewed in Safari.</span></li>
+            <li><b>Windows zoom tool</b><span className="m">On Windows, <kbd>Ctrl</kbd><kbd>Space</kbd> switches to the zoom tool.</span></li>
           </ul>
         </div>
       </section>
@@ -142,7 +148,8 @@ export default function Home() {
             <div className="row"><span className="keys"><kbd>&#8984;</kbd><span className="plus">+</span><kbd>click</kbd></span><span className="desc"><b>Deep select</b> &mdash; grab a layer inside its parent directly</span></div>
             <div className="row"><span className="keys"><kbd>&#8984;</kbd><span className="plus">+</span><kbd>right-click</kbd></span><span className="desc">List every layer under the cursor, then pick the one you want</span></div>
             <div className="row"><span className="keys"><kbd>Enter</kbd></span><span className="desc">Step <b>into</b> the selected element &mdash; selects its children. On text it edits the text; on a vector path it enters edit mode</span></div>
-            <div className="row"><span className="keys"><kbd>Shift</kbd><kbd>Enter</kbd></span><span className="desc">Step <b>back up</b> the tree &mdash; selects the parent. <kbd>Esc</kbd> and <kbd>\</kbd> do the same; from the top level Esc clears the selection</span></div>
+            <div className="row"><span className="keys"><kbd>Shift</kbd><kbd>Enter</kbd></span><span className="desc">Step <b>back up</b> the tree. Selects the parent. <kbd>Esc</kbd> and <kbd>\</kbd> do the same; from the top level Esc clears the selection</span></div>
+            <div className="row"><span className="keys"><kbd>Shift</kbd><kbd>Esc</kbd></span><span className="desc">Clear the selection. Added in the November 2026 build log</span></div>
       
           </div>
       
@@ -246,7 +253,7 @@ export default function Home() {
                 <span className="km-cap hot">,</span><span className="km-cap hot">.</span>
               </div>
             </div>
-            <p className="km-note"><svg><use href="#ic-bulb"/></svg><span>Bold and italic sit outside the system on the usual keys: <kbd>&#8984;</kbd><kbd>B</kbd> and <kbd>&#8984;</kbd><kbd>I</kbd>.</span></p>
+            <p className="km-note"><svg><use href="#ic-bulb"/></svg><span>Bold, italic, and underline sit outside the system on the usual keys: <kbd>&#8984;</kbd><kbd>B</kbd>, <kbd>&#8984;</kbd><kbd>I</kbd>, and <kbd>&#8984;</kbd><kbd>U</kbd>.</span></p>
           </div>
       
           <h3>type features</h3>
@@ -257,6 +264,9 @@ export default function Home() {
             <li><b>Keep CJK words together</b><span className="m">The same formatting options include a setting to keep CJK words together.</span></li>
             <li><b>Type tokens in the font menu</b><span className="m">Typography tokens show in the font dropdown, alongside your favorite fonts.</span></li>
             <li><b>Text stroke</b><span className="m">There's a dedicated Text Stroke panel for outlined type.</span></li>
+            <li><b>Rich text in one layer</b><span className="m">Style a character, word, or phrase inside one text element, by hand or with an agent. Snapshot keeps that formatting when it copies a page.</span></li>
+            <li><b>Paper Mono is in the menu</b><span className="m">Paper Mono is pre-installed. It is free and open source, with variable weight, coding ligatures, and duospacing. Download it from <a href="https://paper.design/mono">paper.design/mono</a>.</span></li>
+            <li><b>New text defaults to Inter</b><span className="m">November 2026 changed the default font on new text elements to Inter.</span></li>
             <li className="wide"><b>It types like a native app</b><span className="m">macOS text replacements, emoji, diacritics, and system-standard line and word navigation all work. Hidden truncated text reveals itself while you're editing.</span></li>
           </ul>
         </div>
@@ -303,8 +313,8 @@ export default function Home() {
           </div>
       
           <div className="ledger">
-            <div className="row"><span className="keys"><kbd>Shift</kbd><kbd>&#8984;</kbd><kbd>I</kbd></span><span className="desc"><b>Generate a raster image</b> &mdash; GPT Image 2, Nano Banana 2/Pro, Flux 2, Seedream 4.5, OpenAI Image Edit</span></div>
-            <div className="row"><span className="keys"><kbd>Shift</kbd><kbd>&#8984;</kbd><kbd>J</kbd></span><span className="desc"><b>Generate an SVG</b> (Quiver) &mdash; the surrounding frame's context can inform the result</span></div>
+            <div className="row"><span className="keys"><kbd>Shift</kbd><kbd>&#8984;</kbd><kbd>I</kbd></span><span className="desc"><b>Generate a raster image</b>. OpenAI Image 2.6 (including GIF), Nano Banana 2.1/Pro, Flux 2, Seedream 4.5, OpenAI Image Edit. Nano Banana 3 was announced as live in Paper on Dec 14, 2026</span></div>
+            <div className="row"><span className="keys"><kbd>Shift</kbd><kbd>&#8984;</kbd><kbd>J</kbd></span><span className="desc"><b>Generate an SVG</b> (Quiver). Quiver 2.5 is the current model. The surrounding frame's context can inform the result, then you can tweak the paths with the pen tool</span></div>
             <div className="row"><span className="keys"><kbd>Shift</kbd><kbd>&#8984;</kbd><kbd>K</kbd></span><span className="desc">Upload images</span></div>
           </div>
       
@@ -373,10 +383,45 @@ export default function Home() {
           </ul>
         </div>
       </section>
+
+      {/* 08 COMPONENTS --------------------------------------------- */}
+      <section className="artboard" id="components">
+        <p className="ab-label"><span className="num" aria-hidden="true">08</span> components</p>
+        <div className="ab-frame">
+          <div className="ab-head">
+            <span className="icon"><svg><use href="#ic-component"/></svg></span>
+            <div>
+              <h2 className="ab-title">Components</h2>
+              <p className="sub">Reusable JSX pieces with props, slots, and overrides. Public beta as of December 15, 2026. Along with tokens, they are the design system on the canvas.</p>
+            </div>
+          </div>
+
+          <div className="ledger">
+            <div className="row"><span className="keys"><kbd>&#8997;</kbd><kbd>&#8984;</kbd><kbd>K</kbd></span><span className="desc">Create a component from the selected frame. Right-click, Create component does the same</span></div>
+          </div>
+
+          <h3>make and place</h3>
+          <ul className="tips">
+            <li className="wide"><b>Ask the agent to pull them from code</b><span className="m">Components from your codebase keep a link to where they live, so later updates use fewer tokens and hit the right file. The official prompt asks the agent to build every UI component, using tokens from the codebase, and drop one instance of each on a frame titled Components.</span></li>
+            <li><b>Place an instance</b><span className="m">Click a component in the Components tab to add it to the center of the view, drag it onto the canvas, or ask the agent to use it.</span></li>
+            <li><b>Combine states with an agent</b><span className="m">Design the main states, then ask the agent to turn them into one component. Paper says agents are good at combining those states.</span></li>
+          </ul>
+
+          <h3>props, slots, overrides</h3>
+          <ul className="tips">
+            <li><b>Props live in the right panel</b><span className="m">Inputs such as a title or a variant. Agents wire them up when they create the component, or you can name the layers yourself.</span></li>
+            <li><b>Slots take any content</b><span className="m">Any layer that is not dimmed in the layer list is a slot. Drag or paste into it. Right-click the slot container and choose Reset slots to bring the placeholder back.</span></li>
+            <li><b>Overrides stay on the instance</b><span className="m">Change size, color, or anything that is not a prop or a slot. Other instances keep their own overrides when the main component updates.</span></li>
+            <li><b>Reset or push overrides</b><span className="m">Right-click, Reset instance clears overrides. To push an instance back to the main component, ask the agent. Direct canvas editing of the main component is still coming.</span></li>
+            <li className="wide"><b>Detach when you need a one-off</b><span className="m">Right-click, Detach instance. The copy becomes a regular frame and no longer follows the main component. Use it to rearrange layers or start something new.</span></li>
+            <li className="wide"><b><svg><use href="#ic-warn"/></svg>Figma components still detach on paste</b><span className="m">Pasting from Figma still turns components, instances, and variables into ordinary layers. Paper components are a separate system. Recreate them in Paper, or ask an agent to rebuild them from code.</span></li>
+          </ul>
+        </div>
+      </section>
       
-      {/* 08 EXPORT ------------------------------------------------- */}
+      {/* 09 EXPORT ------------------------------------------------- */}
       <section className="artboard" id="export">
-        <p className="ab-label"><span className="num" aria-hidden="true">08</span> export</p>
+        <p className="ab-label"><span className="num" aria-hidden="true">09</span> export</p>
         <div className="ab-frame">
           <div className="ab-head">
             <span className="icon"><svg><use href="#ic-export"/></svg></span>
@@ -410,7 +455,7 @@ export default function Home() {
       
       {/* 09 FIGMA -------------------------------------------------- */}
       <section className="artboard" id="figma">
-        <p className="ab-label"><span className="num" aria-hidden="true">09</span> migration</p>
+        <p className="ab-label"><span className="num" aria-hidden="true">10</span> migration</p>
         <div className="ab-frame">
           <div className="ab-head">
             <span className="icon brand"><svg><use href="#ic-figma"/></svg></span>
@@ -440,8 +485,8 @@ export default function Home() {
             <section className="no">
               <h4><svg><use href="#ic-x"/></svg>DOESN'T TRANSFER</h4>
               <ul>
-                <li>Components and variables &mdash; they detach on paste</li>
-                <li>Rich text with mixed styles</li>
+                <li>Figma components and variables. They still detach on paste</li>
+                <li>Figma rich text with mixed styles. Paper itself now supports mixed styles in one text layer</li>
                 <li>Gradient strokes and diamond gradients</li>
                 <li>Noise, texture, and glass effects</li>
                 <li>Repeat patterns</li>
@@ -454,7 +499,7 @@ export default function Home() {
           <ul className="tips">
             <li><b><svg><use href="#ic-warn"/></svg>Images need the browser extension</b><span className="m">Figma image fills require Paper's browser extension connected to a Figma account that can open the source file. Without it the paste succeeds but the images are missing.</span></li>
             <li><b>HTML pastes as layers</b><span className="m">Paste HTML with inline styles and it becomes editable layers. Paper Snapshot goes further: copy an entire webpage as editable layers.</span></li>
-            <li className="wide"><b>Snapshot is a browser extension you run</b><span className="m">It is not an agent tool. Turn on Paper Snapshot with <kbd>Shift</kbd><kbd>&#8984;</kbd><kbd>P</kbd>, choose an element, then paste the editable layers into Paper with <kbd>&#8984;</kbd><kbd>V</kbd>.</span></li>
+            <li className="wide"><b>Snapshot is a browser extension you run</b><span className="m">It is not an agent tool. Turn on Paper Snapshot with <kbd>Shift</kbd><kbd>&#8984;</kbd><kbd>P</kbd>, choose an element, then paste the editable layers into Paper with <kbd>&#8984;</kbd><kbd>V</kbd>. Snapshot now keeps mixed text styles, and it captures form fields, tables, and overlapping elements more accurately.</span></li>
             <li className="wide"><b><svg><use href="#ic-warn"/></svg>Snapshotting localhost needs CORS</b><span className="m">Pointing Snapshot at a local dev server requires CORS configured on it &mdash; the docs have per-server guides.</span></li>
           </ul>
         </div>
@@ -462,7 +507,7 @@ export default function Home() {
       
       {/* 10 COLLAB ------------------------------------------------- */}
       <section className="artboard" id="collab">
-        <p className="ab-label"><span className="num" aria-hidden="true">10</span> collaboration</p>
+        <p className="ab-label"><span className="num" aria-hidden="true">11</span> collaboration</p>
         <div className="ab-frame">
           <div className="ab-head">
             <span className="icon"><svg><use href="#ic-comment"/></svg></span>
@@ -480,7 +525,7 @@ export default function Home() {
             <li className="wide"><b>Pin the issues, then send the agent through</b><span className="m">Comments are for teammates <em>and</em> agents. Mark every problem you see, then ask an agent to read the threads and fix them in one pass.</span></li>
             <li className="wide"><b>Comments stay visible</b><span className="m">Creating a comment unhides comments. Unread comments are easier to spot, and attachments open in a lightbox.</span></li>
             <li className="third"><b>Follow a teammate</b><span className="m">Click a collaborator's cursor to follow their view. Right-click for cursor chat on the canvas.</span></li>
-            <li className="third"><b>Free seats are generous</b><span className="m">Free teams invite editors at no cost, and viewer roles with folder or file-level access are free too. View-only links work outside the team, anonymous visitors included.</span></li>
+            <li className="third"><b>Free seats are generous</b><span className="m">Free teams invite editors at no cost, and viewer roles with folder or file-level access are free too. View-only links work outside the team, anonymous visitors included. Paste a list of email addresses to invite several teammates at once.</span></li>
             <li className="third"><b>Agents show presence</b><span className="m">When an AI agent works in your file over MCP, it appears with a presence indicator like any other collaborator.</span></li>
           </ul>
         </div>
@@ -488,7 +533,7 @@ export default function Home() {
       
       {/* 11 MCP ---------------------------------------------------- */}
       <section className="artboard" id="mcp">
-        <p className="ab-label"><span className="num" aria-hidden="true">11</span> agents</p>
+        <p className="ab-label"><span className="num" aria-hidden="true">12</span> agents</p>
         <div className="ab-frame">
           <div className="ab-head">
             <span className="icon"><svg><use href="#ic-mcp"/></svg></span>
@@ -502,7 +547,7 @@ export default function Home() {
           <ul className="tips">
             <li className="wide"><b>One click from the editor</b><span className="m">With nothing selected, open the MCP panel on the right, or the Connect your agent callout in the top right. Pick your agent and click Add. Manual steps stay in that dialog.</span></li>
             <li className="wide"><b>The old HTTP URL still works</b><span className="m">Desktop still serves <code>http://127.0.0.1:29979/mcp</code> while a file is open. The block below is that older path.</span></li>
-            <li className="wide"><b><svg><use href="#ic-warn"/></svg>Remote MCP is not in the app yet</b><span className="m">The September 2026 coming-soon list names Remote MCP, components, rich text editing, a scale tool, and per-file permissions.</span></li>
+            <li className="wide"><b>Remote MCP for cloud agents</b><span className="m">Ask a cloud agent to add the Paper MCP server at <code>https://mcp.paper.design</code>, then sign in. Use this when Paper Desktop is closed. At the desk, Paper still recommends the local Desktop MCP. Remote MCP is in early access. The September coming-soon list still names a scale tool and per-file permissions.</span></li>
           </ul>
           <div className="term">
             <header>
@@ -528,12 +573,13 @@ export default function Home() {
           <ul className="tips">
             <li><b>Cursor plugin</b><span className="m">Run <button className="cmd" type="button" data-copy="/add-plugin paper-desktop">/add-plugin paper-desktop</button> in the agent panel, or install Paper from the Cursor Marketplace.</span></li>
             <li><b>Codex</b><span className="m">In the MCP panel, click Add to Codex. That covers the ChatGPT app and the Codex CLI. To install by hand, copy the Paper CLI path from the panel and run <code>codex mcp add paper -- /path/to/paper mcp</code>.</span></li>
-            <li className="wide"><b>Other MCP hosts</b><span className="m">The same panel has one-click setup for the GitHub Copilot app, VS Code, Antigravity, and OpenCode. Copilot means the GitHub Copilot app. VS Code has its own Add to VS Code button. Manual steps are in the <a href="https://paper.design/docs/mcp">MCP docs</a>.</span></li>
+            <li className="wide"><b>Other MCP hosts</b><span className="m">The same panel has one-click setup for the GitHub Copilot app, VS Code, Antigravity, OpenCode, and fx. Command Code uses a terminal command from the docs. Copilot means the GitHub Copilot app. VS Code has its own Add to VS Code button. Manual steps are in the <a href="https://paper.design/docs/mcp">MCP docs</a>.</span></li>
           </ul>
       
           <h3>living with it</h3>
           <ul className="tips">
-            <li><b>What agents can do</b><span className="m">Read selection and file info, take screenshots, export JSX/PNG/SVG/video, create artboards, edit text and styles, and move, duplicate, or delete elements.</span></li>
+            <li><b>What agents can do</b><span className="m">Read selection and file info, take screenshots, export JSX/PNG/SVG/video, create artboards, edit text and styles, move, duplicate, or delete elements, and find, create, rename, move, and archive files and folders.</span></li>
+            <li><b>Agents can build and use components</b><span className="m">Ask an agent to create components from the codebase or from frames on the canvas, then to place instances, set props, fill slots, and push updates back to code. See <a href="#components">Components</a>.</span></li>
             <li><b>Agents can generate images</b><span className="m">Ask for an image in the open file. The MCP docs use this connection check: Generate an image of a beautiful sunset in Paper.</span></li>
             <li className="wide"><b>WebMCP for in-browser agents</b><span className="m">The browser app supports <a href="https://webmcp.paper.design/">WebMCP</a>, so an in-browser agent can use Paper. The published example is for Paper partners: Chrome 150 or newer, the WebMCP origin trial, and Paper has to allow your origin. Sample code is in the <a href="https://github.com/paper-design/webmcp-agent-example">webmcp-agent-example</a> repo.</span></li>
             <li><b>Workflow ideas</b><span className="m">Pull design-system colors from Figma via dual MCPs, fill placeholders with real Notion content, or convert canvas designs into React and Tailwind pages.</span></li>
