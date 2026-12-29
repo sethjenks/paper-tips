@@ -27,6 +27,8 @@
   /* --- accent: Paper periwinkle, used sparingly ------------- */
   --accent:#86B9FF;
   --accent-dim:rgba(134,185,255,.16);
+  /* paper.design --color-blue, also the homepage logo fill #81ACEC */
+  --brand-blue:#81ADEC;
 
   --kbd-bg:rgba(255,255,255,.05);
   --kbd-line:rgba(255,255,255,.10);
@@ -421,8 +423,8 @@ kbd{
 .new-badge{
   display:inline-flex; align-items:center; flex:none;
   margin-left:6px; padding:1px 6px 0;
-  border:1px solid var(--line-2); border-radius:var(--r-pill);
-  background:var(--accent-dim); color:var(--ink);
+  border:1px solid var(--brand-blue); border-radius:var(--r-pill);
+  background:var(--brand-blue); color:var(--sunk);
   font-family:var(--mono); font-size:var(--t-label); font-weight:var(--w-body);
   letter-spacing:.08em; line-height:1.35; text-transform:uppercase;
   vertical-align:middle;
