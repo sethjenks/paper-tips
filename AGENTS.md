@@ -14,7 +14,7 @@ This project looks like "just a static page" but carries a measured design contr
 - **Notes are markdown-backed.** Files live in `content/notes`; `lib/notes.ts` is the only data interface routes should import. It parses frontmatter and markdown today so that a CMS can replace the filesystem later without changing the route contract.
 - **Stacks are a JSON catalog.** Files live in `content/blocks` and `content/stacks`; `lib/stacks.ts` is the only data interface routes should import. Schemas live in `content/stacks/schema`. This is not Markdown-primary and has no database.
 - **Shared chrome stays shared.** `components/SiteChrome.tsx` owns the ruler and Guide / Notes navigation (Stacks is unpublished from the nav until it is ready); `components/SiteFooter.tsx` owns the footer variants. `components/IconSprite.tsx` is mounted once from the root layout. `components/GuideEffects.tsx` remains the only client island and only renders on the guide.
-- **`app/globals.css` is the complete stylesheet.** Keep its source order intact. Inter and Geist Mono are self-hosted through `next/font`; the rendered page makes no external font request.
+- **`app/globals.css` is the complete stylesheet.** Keep its source order intact. Inter and Paper Mono are self-hosted through `next/font`; the rendered page makes no external font request. Paper Mono ships with its OFL license in `fonts/paper-mono`.
 - Install with `npm install`, preview with `npm run dev`, and verify a production build with `npm run build`.
 
 ### The design contract (do not drift)

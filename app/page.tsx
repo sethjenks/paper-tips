@@ -1,4 +1,5 @@
 import { GuideEffects } from "../components/GuideEffects";
+import { NewBadge } from "../components/NewBadge";
 import { SiteChrome } from "../components/SiteChrome";
 import { SiteFooter } from "../components/SiteFooter";
 
@@ -53,7 +54,7 @@ export default function Home() {
           <li><a href="#vector"><svg><use href="#ic-pen"/></svg><span className="lbl">Vector &amp; pen</span><span className="n" aria-hidden="true">05</span></a></li>
           <li><a href="#ai"><svg><use href="#ic-ai"/></svg><span className="lbl">AI &amp; shaders</span><span className="n" aria-hidden="true">06</span></a></li>
           <li><a href="#color"><svg><use href="#ic-color"/></svg><span className="lbl">Color &amp; tokens</span><span className="n" aria-hidden="true">07</span></a></li>
-          <li><a href="#components"><svg><use href="#ic-component"/></svg><span className="lbl">Components</span><span className="n" aria-hidden="true">08</span></a></li>
+          <li><a href="#components"><svg><use href="#ic-component"/></svg><span className="lbl">Components</span><NewBadge /><span className="n" aria-hidden="true">08</span></a></li>
           <li><a href="#export"><svg><use href="#ic-export"/></svg><span className="lbl">Export</span><span className="n" aria-hidden="true">09</span></a></li>
           <li><a href="#figma"><svg className="brandmark"><use href="#ic-figma"/></svg><span className="lbl">Figma &amp; paste</span><span className="n" aria-hidden="true">10</span></a></li>
           <li><a href="#collab"><svg><use href="#ic-comment"/></svg><span className="lbl">Collaboration</span><span className="n" aria-hidden="true">11</span></a></li>
@@ -71,7 +72,7 @@ export default function Home() {
           <li><a href="#vector"><svg><use href="#ic-pen"/></svg>Vector &amp; pen</a></li>
           <li><a href="#ai"><svg><use href="#ic-ai"/></svg>AI &amp; shaders</a></li>
           <li><a href="#color"><svg><use href="#ic-color"/></svg>Color &amp; tokens</a></li>
-          <li><a href="#components"><svg><use href="#ic-component"/></svg>Components</a></li>
+          <li><a href="#components"><svg><use href="#ic-component"/></svg>Components<NewBadge /></a></li>
           <li><a href="#export"><svg><use href="#ic-export"/></svg>Export</a></li>
           <li><a href="#figma"><svg className="brandmark"><use href="#ic-figma"/></svg>Figma &amp; paste</a></li>
           <li><a href="#collab"><svg><use href="#ic-comment"/></svg>Collaboration</a></li>
@@ -124,10 +125,10 @@ export default function Home() {
             <li><b>Desktop tabs</b><span className="m">Paper Desktop supports tabs, so you can keep multiple files open like a browser.</span></li>
             <li><b>Agents work in background tabs</b><span className="m">An agent can work across those open files, including ones sitting in background tabs.</span></li>
             <li><b>Large files got faster</b><span className="m">Memory use is about half of what it was. New tabs and page switches load faster, and pan and zoom are much smoother in big files.</span></li>
-            <li><b>Set a file thumbnail</b><span className="m">Right-click an artboard and choose Set as thumbnail to use it as the file cover.</span></li>
-            <li><b>Page icons and dividers</b><span className="m">Right-click a page to change its icon or add a divider in the page list.</span></li>
-            <li><b>Safari can view files</b><span className="m">Paper files can be viewed in Safari.</span></li>
-            <li><b>Windows zoom tool</b><span className="m">On Windows, <kbd>Ctrl</kbd><kbd>Space</kbd> switches to the zoom tool.</span></li>
+            <li><b>Set a file thumbnail<NewBadge /></b><span className="m">Right-click an artboard and choose Set as thumbnail to use it as the file cover.</span></li>
+            <li><b>Page icons and dividers<NewBadge /></b><span className="m">Right-click a page to change its icon or add a divider in the page list.</span></li>
+            <li><b>Safari can view files<NewBadge /></b><span className="m">Paper files can be viewed in Safari.</span></li>
+            <li><b>Windows zoom tool<NewBadge /></b><span className="m">On Windows, <kbd>Ctrl</kbd><kbd>Space</kbd> switches to the zoom tool.</span></li>
           </ul>
         </div>
       </section>
@@ -149,7 +150,7 @@ export default function Home() {
             <div className="row"><span className="keys"><kbd>&#8984;</kbd><span className="plus">+</span><kbd>right-click</kbd></span><span className="desc">List every layer under the cursor, then pick the one you want</span></div>
             <div className="row"><span className="keys"><kbd>Enter</kbd></span><span className="desc">Step <b>into</b> the selected element &mdash; selects its children. On text it edits the text; on a vector path it enters edit mode</span></div>
             <div className="row"><span className="keys"><kbd>Shift</kbd><kbd>Enter</kbd></span><span className="desc">Step <b>back up</b> the tree. Selects the parent. <kbd>Esc</kbd> and <kbd>\</kbd> do the same; from the top level Esc clears the selection</span></div>
-            <div className="row"><span className="keys"><kbd>Shift</kbd><kbd>Esc</kbd></span><span className="desc">Clear the selection. Added in the November 2026 build log</span></div>
+            <div className="row"><span className="keys"><kbd>Shift</kbd><kbd>Esc</kbd></span><span className="desc">Clear the selection. Added in the November 2026 build log<NewBadge /></span></div>
       
           </div>
       
@@ -264,9 +265,9 @@ export default function Home() {
             <li><b>Keep CJK words together</b><span className="m">The same formatting options include a setting to keep CJK words together.</span></li>
             <li><b>Type tokens in the font menu</b><span className="m">Typography tokens show in the font dropdown, alongside your favorite fonts.</span></li>
             <li><b>Text stroke</b><span className="m">There's a dedicated Text Stroke panel for outlined type.</span></li>
-            <li><b>Rich text in one layer</b><span className="m">Style a character, word, or phrase inside one text element, by hand or with an agent. Snapshot keeps that formatting when it copies a page.</span></li>
-            <li><b>Paper Mono is in the menu</b><span className="m">Paper Mono is pre-installed. It is free and open source, with variable weight, coding ligatures, and duospacing. Download it from <a href="https://paper.design/mono">paper.design/mono</a>.</span></li>
-            <li><b>New text defaults to Inter</b><span className="m">November 2026 changed the default font on new text elements to Inter.</span></li>
+            <li><b>Rich text in one layer<NewBadge /></b><span className="m">Style a character, word, or phrase inside one text element, by hand or with an agent. Snapshot keeps that formatting when it copies a page.</span></li>
+            <li><b>Paper Mono is in the menu<NewBadge /></b><span className="m">Paper Mono is pre-installed. It is free and open source, with variable weight, coding ligatures, and duospacing. Download it from <a href="https://paper.design/mono">paper.design/mono</a>.</span></li>
+            <li><b>New text defaults to Inter<NewBadge /></b><span className="m">November 2026 changed the default font on new text elements to Inter.</span></li>
             <li className="wide"><b>It types like a native app</b><span className="m">macOS text replacements, emoji, diacritics, and system-standard line and word navigation all work. Hidden truncated text reveals itself while you're editing.</span></li>
           </ul>
         </div>
@@ -313,8 +314,8 @@ export default function Home() {
           </div>
       
           <div className="ledger">
-            <div className="row"><span className="keys"><kbd>Shift</kbd><kbd>&#8984;</kbd><kbd>I</kbd></span><span className="desc"><b>Generate a raster image</b>. OpenAI Image 2.6 (including GIF), Nano Banana 2.1/Pro, Flux 2, Seedream 4.5, OpenAI Image Edit. Nano Banana 3 was announced as live in Paper on Dec 14, 2026</span></div>
-            <div className="row"><span className="keys"><kbd>Shift</kbd><kbd>&#8984;</kbd><kbd>J</kbd></span><span className="desc"><b>Generate an SVG</b> (Quiver). Quiver 2.5 is the current model. The surrounding frame's context can inform the result, then you can tweak the paths with the pen tool</span></div>
+            <div className="row"><span className="keys"><kbd>Shift</kbd><kbd>&#8984;</kbd><kbd>I</kbd></span><span className="desc"><b>Generate a raster image</b>. OpenAI Image 2.6 (including GIF), Nano Banana 2.1/Pro, Flux 2, Seedream 4.5, OpenAI Image Edit. Nano Banana 3 was announced as live in Paper on Dec 14, 2026<NewBadge /></span></div>
+            <div className="row"><span className="keys"><kbd>Shift</kbd><kbd>&#8984;</kbd><kbd>J</kbd></span><span className="desc"><b>Generate an SVG</b> (Quiver). Quiver 2.5 is the current model. The surrounding frame's context can inform the result, then you can tweak the paths with the pen tool<NewBadge /></span></div>
             <div className="row"><span className="keys"><kbd>Shift</kbd><kbd>&#8984;</kbd><kbd>K</kbd></span><span className="desc">Upload images</span></div>
           </div>
       
@@ -386,12 +387,12 @@ export default function Home() {
 
       {/* 08 COMPONENTS --------------------------------------------- */}
       <section className="artboard" id="components">
-        <p className="ab-label"><span className="num" aria-hidden="true">08</span> components</p>
+        <p className="ab-label"><span className="num" aria-hidden="true">08</span> components<NewBadge /></p>
         <div className="ab-frame">
           <div className="ab-head">
             <span className="icon"><svg><use href="#ic-component"/></svg></span>
             <div>
-              <h2 className="ab-title">Components</h2>
+              <h2 className="ab-title">Components<NewBadge /></h2>
               <p className="sub">Reusable JSX pieces with props, slots, and overrides. Public beta as of December 15, 2026. Along with tokens, they are the design system on the canvas.</p>
             </div>
           </div>
@@ -499,7 +500,7 @@ export default function Home() {
           <ul className="tips">
             <li><b><svg><use href="#ic-warn"/></svg>Images need the browser extension</b><span className="m">Figma image fills require Paper's browser extension connected to a Figma account that can open the source file. Without it the paste succeeds but the images are missing.</span></li>
             <li><b>HTML pastes as layers</b><span className="m">Paste HTML with inline styles and it becomes editable layers. Paper Snapshot goes further: copy an entire webpage as editable layers.</span></li>
-            <li className="wide"><b>Snapshot is a browser extension you run</b><span className="m">It is not an agent tool. Turn on Paper Snapshot with <kbd>Shift</kbd><kbd>&#8984;</kbd><kbd>P</kbd>, choose an element, then paste the editable layers into Paper with <kbd>&#8984;</kbd><kbd>V</kbd>. Snapshot now keeps mixed text styles, and it captures form fields, tables, and overlapping elements more accurately.</span></li>
+            <li className="wide"><b>Snapshot is a browser extension you run<NewBadge /></b><span className="m">It is not an agent tool. Turn on Paper Snapshot with <kbd>Shift</kbd><kbd>&#8984;</kbd><kbd>P</kbd>, choose an element, then paste the editable layers into Paper with <kbd>&#8984;</kbd><kbd>V</kbd>. Snapshot now keeps mixed text styles, and it captures form fields, tables, and overlapping elements more accurately.</span></li>
             <li className="wide"><b><svg><use href="#ic-warn"/></svg>Snapshotting localhost needs CORS</b><span className="m">Pointing Snapshot at a local dev server requires CORS configured on it &mdash; the docs have per-server guides.</span></li>
           </ul>
         </div>
@@ -525,7 +526,7 @@ export default function Home() {
             <li className="wide"><b>Pin the issues, then send the agent through</b><span className="m">Comments are for teammates <em>and</em> agents. Mark every problem you see, then ask an agent to read the threads and fix them in one pass.</span></li>
             <li className="wide"><b>Comments stay visible</b><span className="m">Creating a comment unhides comments. Unread comments are easier to spot, and attachments open in a lightbox.</span></li>
             <li className="third"><b>Follow a teammate</b><span className="m">Click a collaborator's cursor to follow their view. Right-click for cursor chat on the canvas.</span></li>
-            <li className="third"><b>Free seats are generous</b><span className="m">Free teams invite editors at no cost, and viewer roles with folder or file-level access are free too. View-only links work outside the team, anonymous visitors included. Paste a list of email addresses to invite several teammates at once.</span></li>
+            <li className="third"><b>Free seats are generous<NewBadge /></b><span className="m">Free teams invite editors at no cost, and viewer roles with folder or file-level access are free too. View-only links work outside the team, anonymous visitors included. Paste a list of email addresses to invite several teammates at once.</span></li>
             <li className="third"><b>Agents show presence</b><span className="m">When an AI agent works in your file over MCP, it appears with a presence indicator like any other collaborator.</span></li>
           </ul>
         </div>
@@ -547,7 +548,7 @@ export default function Home() {
           <ul className="tips">
             <li className="wide"><b>One click from the editor</b><span className="m">With nothing selected, open the MCP panel on the right, or the Connect your agent callout in the top right. Pick your agent and click Add. Manual steps stay in that dialog.</span></li>
             <li className="wide"><b>The old HTTP URL still works</b><span className="m">Desktop still serves <code>http://127.0.0.1:29979/mcp</code> while a file is open. The block below is that older path.</span></li>
-            <li className="wide"><b>Remote MCP for cloud agents</b><span className="m">Ask a cloud agent to add the Paper MCP server at <code>https://mcp.paper.design</code>, then sign in. Use this when Paper Desktop is closed. At the desk, Paper still recommends the local Desktop MCP. Remote MCP is in early access. The September coming-soon list still names a scale tool and per-file permissions.</span></li>
+            <li className="wide"><b>Remote MCP for cloud agents<NewBadge /></b><span className="m">Ask a cloud agent to add the Paper MCP server at <code>https://mcp.paper.design</code>, then sign in. Use this when Paper Desktop is closed. At the desk, Paper still recommends the local Desktop MCP. Remote MCP is in early access. The September coming-soon list still names a scale tool and per-file permissions.</span></li>
           </ul>
           <div className="term">
             <header>
@@ -573,13 +574,13 @@ export default function Home() {
           <ul className="tips">
             <li><b>Cursor plugin</b><span className="m">Run <button className="cmd" type="button" data-copy="/add-plugin paper-desktop">/add-plugin paper-desktop</button> in the agent panel, or install Paper from the Cursor Marketplace.</span></li>
             <li><b>Codex</b><span className="m">In the MCP panel, click Add to Codex. That covers the ChatGPT app and the Codex CLI. To install by hand, copy the Paper CLI path from the panel and run <code>codex mcp add paper -- /path/to/paper mcp</code>.</span></li>
-            <li className="wide"><b>Other MCP hosts</b><span className="m">The same panel has one-click setup for the GitHub Copilot app, VS Code, Antigravity, OpenCode, and fx. Command Code uses a terminal command from the docs. Copilot means the GitHub Copilot app. VS Code has its own Add to VS Code button. Manual steps are in the <a href="https://paper.design/docs/mcp">MCP docs</a>.</span></li>
+            <li className="wide"><b>Other MCP hosts<NewBadge /></b><span className="m">The same panel has one-click setup for the GitHub Copilot app, VS Code, Antigravity, OpenCode, and fx. Command Code uses a terminal command from the docs. Copilot means the GitHub Copilot app. VS Code has its own Add to VS Code button. Manual steps are in the <a href="https://paper.design/docs/mcp">MCP docs</a>.</span></li>
           </ul>
       
           <h3>living with it</h3>
           <ul className="tips">
-            <li><b>What agents can do</b><span className="m">Read selection and file info, take screenshots, export JSX/PNG/SVG/video, create artboards, edit text and styles, move, duplicate, or delete elements, and find, create, rename, move, and archive files and folders.</span></li>
-            <li><b>Agents can build and use components</b><span className="m">Ask an agent to create components from the codebase or from frames on the canvas, then to place instances, set props, fill slots, and push updates back to code. See <a href="#components">Components</a>.</span></li>
+            <li><b>What agents can do<NewBadge /></b><span className="m">Read selection and file info, take screenshots, export JSX/PNG/SVG/video, create artboards, edit text and styles, move, duplicate, or delete elements, and find, create, rename, move, and archive files and folders.</span></li>
+            <li><b>Agents can build and use components<NewBadge /></b><span className="m">Ask an agent to create components from the codebase or from frames on the canvas, then to place instances, set props, fill slots, and push updates back to code. See <a href="#components">Components</a>.</span></li>
             <li><b>Agents can generate images</b><span className="m">Ask for an image in the open file. The MCP docs use this connection check: Generate an image of a beautiful sunset in Paper.</span></li>
             <li className="wide"><b>WebMCP for in-browser agents</b><span className="m">The browser app supports <a href="https://webmcp.paper.design/">WebMCP</a>, so an in-browser agent can use Paper. The published example is for Paper partners: Chrome 150 or newer, the WebMCP origin trial, and Paper has to allow your origin. Sample code is in the <a href="https://github.com/paper-design/webmcp-agent-example">webmcp-agent-example</a> repo.</span></li>
             <li><b>Workflow ideas</b><span className="m">Pull design-system colors from Figma via dual MCPs, fill placeholders with real Notion content, or convert canvas designs into React and Tailwind pages.</span></li>

@@ -58,8 +58,8 @@ export function SiteFooter({ kind = "guide" }: SiteFooterProps) {
         <a href="https://paper.design/blog/components">components announcement</a> on
         Dec 28, 2026, covering October through December 2026: rich text, Paper Mono,
         Remote MCP, and components. Shortcuts shown for macOS. Styled after
-        paper.design; Matter is a commercial face, so this page uses Inter and Geist
-        Mono as stand-ins.
+        paper.design. Matter is a commercial face, so this page uses Inter as a
+        stand-in. Paper Mono is free and open source, and this page self-hosts it.
       </p>
       <p className="fine">
         The Paper and Figma logos are trademarks of their respective owners and appear

@@ -21,9 +21,12 @@ declare global {
 }
 
 function buildCardSVG() {
-  const mono = "Geist Mono, ui-monospace, monospace";
+  const mono = "Paper Mono, ui-monospace, monospace";
   const sans = "Inter, system-ui, sans-serif";
-  const monoCss = '"Geist Mono", ui-monospace, monospace';
+  const loadedMono = getComputedStyle(document.documentElement)
+    .getPropertyValue("--font-paper-mono")
+    .trim();
+  const monoCss = loadedMono || '"Paper Mono", ui-monospace, monospace';
   const sansCss = '"Inter", system-ui, sans-serif';
   const context = document.createElement("canvas").getContext("2d");
 
