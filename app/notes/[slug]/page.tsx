@@ -4,9 +4,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { CommandKeyDemo } from "../../../components/CommandKeyDemo";
+import { NewBadge } from "../../../components/NewBadge";
 import { NoteEffects } from "../../../components/NoteEffects";
 import { SiteChrome } from "../../../components/SiteChrome";
 import { SiteFooter } from "../../../components/SiteFooter";
+import { isNewNote } from "../../../lib/freshness";
 import {
   getAllNotes,
   getNote,
@@ -149,6 +151,7 @@ export default async function NotePage({ params }: NotePageProps) {
             <header className="note-header">
               <div className="note-meta">
                 <span>Field note {String(position).padStart(2, "0")}</span>
+                {isNewNote(note.date) ? <NewBadge /> : null}
                 <i aria-hidden="true"></i>
                 <a href="https://x.com/sethjenks" rel="me noopener">
                   By Seth Jenks

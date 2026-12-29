@@ -14,7 +14,7 @@ This project looks like "just a static page" but carries a measured design contr
 - **Notes are markdown-backed.** Files live in `content/notes`; `lib/notes.ts` is the only data interface routes should import. It parses frontmatter and markdown today so that a CMS can replace the filesystem later without changing the route contract.
 - **Stacks are a JSON catalog.** Files live in `content/blocks` and `content/stacks`; `lib/stacks.ts` is the only data interface routes should import. Schemas live in `content/stacks/schema`. This is not Markdown-primary and has no database.
 - **Shared chrome stays shared.** `components/SiteChrome.tsx` owns the ruler and Guide / Notes navigation (Stacks is unpublished from the nav until it is ready); `components/SiteFooter.tsx` owns the footer variants. `components/IconSprite.tsx` is mounted once from the root layout. `components/GuideEffects.tsx` remains the only client island and only renders on the guide.
-- **`app/globals.css` is the complete stylesheet.** Keep its source order intact. Inter and Geist Mono are self-hosted through `next/font`; the rendered page makes no external font request.
+- **`app/globals.css` is the complete stylesheet.** Keep its source order intact. Inter and Paper Mono are self-hosted through `next/font`; the rendered page makes no external font request. Paper Mono ships with its OFL license in `fonts/paper-mono`.
 - Install with `npm install`, preview with `npm run dev`, and verify a production build with `npm run build`.
 
 ### The design contract (do not drift)
@@ -62,8 +62,8 @@ Check at 1400px, 900px, and 390px widths; also 360px (single-column nav) and 375
 - **Site navigation** — shared Guide / Notes navigation directly below the ruler; `aria-current="page"` marks the active surface. Stacks stays off the nav until it is ready.
 - **Masthead** — `Paper.tips` wordmark + lede; the eyebrow credits paper.design with its logo
 - **The Twelve** (`.quickcard`) — one-screen grid of the 12 core shortcuts; header has "copy as svg", and `@media print` renders *only* this card as a one-pager
-- **Contents** (`.pagenav`, mobile-only ≤1079px) / **Layers rail** (`.rail`, desktop) — same 11 sections, same icons; scrollspy sets `aria-current`
-- **11 artboard sections** — each a `.ab-frame` with corner registration ticks; `#type` has `.featured` (accent label, filled ground, extra air — deliberately *not* wider; a width bleed was tried and removed)
+- **Contents** (`.pagenav`, mobile-only ≤1079px) / **Layers rail** (`.rail`, desktop) — same 12 sections, same icons; scrollspy sets `aria-current`
+- **12 artboard sections** — each a `.ab-frame` with corner registration ticks; `#type` has `.featured` (accent label, filled ground, extra air — deliberately *not* wider; a width bleed was tried and removed)
 - **"high leverage" band** (`.startbar`) — sits directly above `#type` as its lead-in
 - **Footer** — attribution, trademark notice, byline centred in symmetric 64px gaps
 - **Field notes** — `.reading-shell` is deliberately single-column and must not inherit the guide's 186px layers-rail grid. The notes index is an image-led dated list; each post is a `.note-frame` with a hero image and registration ticks. Supporting markdown images sit beside the tutorial step they explain. Print renders a field-note article, while the guide still prints only The Twelve.
@@ -85,4 +85,4 @@ Check at 1400px, 900px, and 390px widths; also 360px (single-column nav) and 375
 
 - Design-iteration history (baseline → critique → polish) lives in the `life-os` vault repo, branch `paper-guide-polish`; pre-critique baseline on its `master`.
 - A shareable preview is published as a Claude artifact (same content, wrapper tags stripped).
-- The guide footer records the Nov 2, 2026 build-log pass covering September 2026. The masthead still says compiled September 2026, the changelog month. Shortcut count and those compiled lines should move together when updating.
+- The guide footer records the Dec 28, 2026 pass covering October through December 2026. The masthead says compiled December 2026. Shortcut count and those compiled lines should move together when updating.

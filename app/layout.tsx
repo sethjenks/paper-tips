@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Geist_Mono, Inter } from "next/font/google";
+import { Inter } from "next/font/google";
+import localFont from "next/font/local";
 import type { ReactNode } from "react";
 
 import { IconSprite } from "../components/IconSprite";
@@ -11,9 +12,12 @@ const inter = Inter({
   variable: "--font-inter",
 });
 
-const geistMono = Geist_Mono({
-  subsets: ["latin"],
-  variable: "--font-geist-mono",
+const paperMono = localFont({
+  src: "../fonts/paper-mono/PaperMono-wght.woff2",
+  variable: "--font-paper-mono",
+  display: "swap",
+  weight: "100 800",
+  fallback: ["SFMono-Regular", "Menlo", "ui-monospace", "monospace"],
 });
 
 const description =
@@ -49,7 +53,7 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${geistMono.variable}`}
+      className={`${inter.variable} ${paperMono.variable}`}
       data-scroll-behavior="smooth"
     >
       <body>

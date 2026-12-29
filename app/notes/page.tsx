@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 
+import { NewBadge } from "../../components/NewBadge";
 import { SiteChrome } from "../../components/SiteChrome";
 import { SiteFooter } from "../../components/SiteFooter";
+import { isNewNote } from "../../lib/freshness";
 import { getAllNotes } from "../../lib/notes";
 
 export const metadata: Metadata = {
@@ -54,9 +56,12 @@ export default function NotesPage() {
                   />
                 </span>
                 <span className="note-row-copy">
-                  <time className="note-date" dateTime={note.date}>
-                    {note.date}
-                  </time>
+                  <span className="note-date-row">
+                    <time className="note-date" dateTime={note.date}>
+                      {note.date}
+                    </time>
+                    {isNewNote(note.date) ? <NewBadge /> : null}
+                  </span>
                   <h2>{note.title}</h2>
                   <p>{note.summary}</p>
                 </span>

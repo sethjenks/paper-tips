@@ -31,6 +31,9 @@ export function IconSprite() {
       <symbol id="ic-mcp" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round">
         <rect x="3.5" y="5" width="17" height="14" rx="1.5"/><path d="M7.5 10l2.5 2-2.5 2M12.5 14.5h4"/>
       </symbol>
+      <symbol id="ic-component" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round">
+        <rect x="3.5" y="3.5" width="10" height="10" rx="1.5"/><rect x="10.5" y="10.5" width="10" height="10" rx="1.5"/>
+      </symbol>
       {/* brand marks. Third-party logos, used nominatively to identify the
            products this guide documents. Both carry their own fill rules, so
            they sit outside the monochrome stroke system above.

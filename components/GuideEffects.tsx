@@ -21,9 +21,12 @@ declare global {
 }
 
 function buildCardSVG() {
-  const mono = "Geist Mono, ui-monospace, monospace";
+  const mono = "Paper Mono, ui-monospace, monospace";
   const sans = "Inter, system-ui, sans-serif";
-  const monoCss = '"Geist Mono", ui-monospace, monospace';
+  const loadedMono = getComputedStyle(document.documentElement)
+    .getPropertyValue("--font-paper-mono")
+    .trim();
+  const monoCss = loadedMono || '"Paper Mono", ui-monospace, monospace';
   const sansCss = '"Inter", system-ui, sans-serif';
   const context = document.createElement("canvas").getContext("2d");
 
@@ -177,9 +180,9 @@ export function GuideEffects() {
                   visibleSections.delete(entry.target.id);
                 }
               });
-              const current = Array.from(linksById.keys()).find((id) =>
-                visibleSections.has(id),
-              );
+              const current = Array.from(linksById.keys())
+                .reverse()
+                .find((id) => visibleSections.has(id));
               railLinks.forEach((link) => {
                 link.setAttribute(
                   "aria-current",
